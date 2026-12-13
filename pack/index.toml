@@ -548,6 +548,10 @@ file = "mods/lets-do-farm-charm.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-foundation.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-herbalbrews.pw.toml"
 metafile = true
 
