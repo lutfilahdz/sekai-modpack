@@ -1,13 +1,13 @@
 name = "Reliable EMI (REMI)"
-filename = "remi-neoforge-1.21.1-4.8.4.jar"
+filename = "remi-neoforge-1.21.1-4.9.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/N9WucjHL/versions/Vgsdo6tQ/remi-neoforge-1.21.1-4.8.4.jar"
+url = "https://cdn.modrinth.com/data/N9WucjHL/versions/wARx7ChX/remi-neoforge-1.21.1-4.9.3.jar"
 hash-format = "sha512"
-hash = "76d50a71c25bb45cafeb213721b4dce2382d1f8908f767bac40d3df422a7f66a6b613dc6e520fac29d246535b8ae66b67858f1bfff0fbb1d06ce761fb1486ca6"
+hash = "3a16ba3a7295f6110ff78289856a799581ddc4a9fac8ddf112849b02587fa2166326f06fe7285ad6be53358aeb96d39707f7c3ba9bce391fe508fa91eb2e9583"
 
 [update]
 [update.modrinth]
 mod-id = "N9WucjHL"
-version = "Vgsdo6tQ"
+version = "wARx7ChX"

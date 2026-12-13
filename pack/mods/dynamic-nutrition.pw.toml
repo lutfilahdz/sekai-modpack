@@ -1,13 +1,13 @@
 name = "Dynamic Nutrition"
-filename = "dynamicnutrition-neoforge-3.0.0.jar"
+filename = "dynamicnutrition-neoforge-4.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qQYZ8bRq/versions/Z3fQnuIJ/dynamicnutrition-neoforge-3.0.0.jar"
+url = "https://cdn.modrinth.com/data/qQYZ8bRq/versions/qAW6X0tG/dynamicnutrition-neoforge-4.0.0.jar"
 hash-format = "sha512"
-hash = "1ea3c6371c1c90d2cff7d915049e8b880c5df485b924e522b1c99d02ca30c41ecf8a18359d7b41598854a294b72247ca03a86752c2ee6abf7fee05a6afc7100f"
+hash = "70a3453269ba20d5fe461233cb64559fb2e2415e14c6e07f37fd0c0ab121bac24771fed62122ac6e16e04df689c444829543dc02cf229668d3855157cf3648d9"
 
 [update]
 [update.modrinth]
 mod-id = "qQYZ8bRq"
-version = "Z3fQnuIJ"
+version = "qAW6X0tG"

@@ -1,13 +1,13 @@
 name = "Create: Cyber Goggles"
-filename = "create_cyber_goggles-1.21.1-8.8.0-neoforge.jar"
+filename = "create_cyber_goggles-neoforge-1.21.1-8.11.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/TlQAWQCY/versions/TSuYI4my/create_cyber_goggles-1.21.1-8.8.0-neoforge.jar"
+url = "https://cdn.modrinth.com/data/TlQAWQCY/versions/1GBFrVso/create_cyber_goggles-neoforge-1.21.1-8.11.0.jar"
 hash-format = "sha512"
-hash = "5e157623aac53c1a7155a6e1512822229e48e174058a34041c75cc62bb3d25d282fba8ccbc89c24873fd7e5fb1d591af7f9545c9280f7def2ac5a4f9d4b57aec"
+hash = "e3091f1493bf7e50f4bd7cb54c4cfca82e1c7a3a995b0a4c4d090b584c8a7e1b5e3842dc2f08fd8f4eb9240bfbe1b946dc5aa82d0611f92db4cc2b368a79649d"
 
 [update]
 [update.modrinth]
 mod-id = "TlQAWQCY"
-version = "TSuYI4my"
+version = "1GBFrVso"
